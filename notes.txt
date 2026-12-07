@@ -1,0 +1,5 @@
+\n - Line break
+\r - overwrites something that has been written
+\" - Place a " inside the print
+\' - Place a ' inside the print
+\\ - Place a \ inside the print
