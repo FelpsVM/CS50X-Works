@@ -1,19 +1,20 @@
 #include <stdio.h>
 #include <cs50.h>
 
-void generateBlocks(int n);
-
 int main(void)
 {
-    int n = get_int("Quantos blocos? ");
-    generateBlocks(n);
-}
+    int lines = get_int("Quantas linhas? ");
+    int colouns = get_int("Quantas colunas? ");
 
-void generateBlocks(int n)
-{
-    for (int i = 0; i < n; i++)
+    for (int i = 0; i < lines; i++)
     {
-        printf("?");
+        for (int c = 0; c < colouns; c++)
+        {
+            printf("#");
+        }
+        printf("\n");
     }
-    printf('\n')
+    
+    int total = lines * colouns;
+    printf("A matriz tem %i tijolos!", total);
 }
