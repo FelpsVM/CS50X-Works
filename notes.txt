@@ -9,3 +9,14 @@
 % i - Printf int
 % li - Printf Long int
 % s - Printf string
+
+Loops:
+int i = 3;
+while (i > 0)
+{
+    i-- //Vai repetir 3 vezes
+}
+
+for (int i = 3; i > 0; i--) {
+    Vai repetir 3 vezes
+}
