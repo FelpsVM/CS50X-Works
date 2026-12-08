@@ -6,7 +6,13 @@ void meow(int n);
 
 int main(void)
 {
-    int number = get_int("Quantos meow's? ");
+    int number;
+    do
+    {
+        number = get_int("Quantos meow's? ");
+    } 
+    while (number <=0);
+    
     meow(number);
 }
 
