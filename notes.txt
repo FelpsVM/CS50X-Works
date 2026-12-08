@@ -3,3 +3,9 @@
 \" - Place a " inside the print
 \' - Place a ' inside the print
 \\ - Place a \ inside the print
+
+% c - Printf char
+% f - Printf float
+% i - Printf int
+% li - Printf Long int
+% s - Printf string
