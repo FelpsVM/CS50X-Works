@@ -3,8 +3,9 @@
 int main(void)
 {
     //Uma string, apenas é um array de chars
-    char c1 = 'H';
-    char c2 = 'I';
-    char c3 = '!';
-    printf("%c %c %c", c1, c2, c3);
+    char words[3];
+    words[0] = 'H';
+    words[1] = 'I';
+    words[2] = '!';
+    printf("%c %c %c", words[0], words[1], words[2]);
 }
