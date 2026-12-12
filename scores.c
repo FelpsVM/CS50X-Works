@@ -2,9 +2,10 @@
 
 int main(void)
 {
-    int score1 = 72;
-    int score2 = 73;
-    int score3 = 33;
+    int scores[3]; // Um array, um bloco de memória moldável
+    scores[0] = 72;
+    scores[1] = 73;
+    scores[2] = 33;
 
-    printf("Average: %0.2f\n", (score1 + score2 + score3) / 3.0);
+    printf("Average: %0.2f\n", (scores[0] + scores[1] + scores[2]) / 3.0);
 }
